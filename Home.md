@@ -1,0 +1,2 @@
+Simple docker service installation mode to make it easier to manage the Moodle Elearning System in a school environment.
+By running 2 App "Moodle" and 1 DB using "MariaDB" assisted by HAProxy for load balancing
